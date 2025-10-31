@@ -1,0 +1,9 @@
+{
+  "AWS_REGION": "ap-south-1",
+  "INSTANCE_TYPE": "t3.small",
+  "KEY_NAME": "techeazy-key",
+  "SECURITY_GROUP_NAME": "techeazy-sg",
+  "STOP_AFTER_MIN": 180,
+  "REPO_URL": "https://github.com/Trainings-TechEazy/test-repo-for-devops.git",
+  "APP_JAR": "hellomvc-0.0.1-SNAPSHOT.jar"
+}
