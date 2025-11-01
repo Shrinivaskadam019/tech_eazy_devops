@@ -1,0 +1,9 @@
+# This Terraform file is created by Shrinivas for TechEazy DevOps PR Assignment
+
+provider "aws" {
+  region = "ap-south-1"
+}
+
+resource "aws_s3_bucket" "tech_eazy_bucket" {
+  bucket = "tech-eazy-bucket-shrinivas"
+}
